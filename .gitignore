@@ -1,10 +1,27 @@
+# Sistema y editores
 .DS_Store
 Thumbs.db
 desktop.ini
-.env
-.env.*
 .vscode/
 .idea/
+
+# Secretos
+.env
+.env.*
+
+# Temporales y copias
 *.bak
 *.tmp
 *~
+node_modules/
+
+# Material privado: nunca va al repositorio público
+privado/
+documentos/
+fotos-originales/
+diseno/
+NOTAS*.md
+*.docx
+*.pptx
+*.pdf
+*.xlsx
