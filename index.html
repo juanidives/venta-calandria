@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa en venta · Calle Calandria al 700 · La Liguria, Resistencia</title>
+<meta name="description" content="Casa en venta por dueño directo en La Liguria, Resistencia (Chaco): dos dormitorios, garage cubierto y patio con parrilla, en un terreno de 10 × 50 m.">
+<!-- Vista previa al compartir el link por WhatsApp o redes.
+     COMPLETAR al publicar: cambiar "img/fachada.jpg" por la dirección completa,
+     por ejemplo https://USUARIO.github.io/REPO/img/fachada.jpg -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Casa en venta · Calle Calandria al 700">
+<meta property="og:description" content="La Liguria, Resistencia. Dos dormitorios, garage cubierto y patio con parrilla. Dueño directo.">
+<meta property="og:image" content="img/fachada.jpg">
+<meta name="theme-color" content="#1c1917">
+<!-- tipografías: Playfair Display (títulos) y DM Sans (texto) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
+<!-- estilos de la página -->
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<a class="saltar" href="#casa">Ir al contenido</a>
+
+<!-- navegación -->
+<nav class="nav" id="nav" aria-label="Principal">
+  <div class="nav-in">
+    <div class="nav-grupo nav-izq">
+      <a class="nl" href="#casa">La casa</a>
+      <a class="nl" href="#ambientes">Ambientes</a>
+      <a class="nl" href="#croquis">Croquis</a>
+    </div>
+    <a class="logo" href="#inicio">Calandria al 700</a>
+    <div class="nav-grupo nav-der">
+      <a class="nl" href="#barrio">Barrio</a>
+      <a class="nl" href="#preguntas">Preguntas</a>
+      <button type="button" class="btn btn-borde nav-cta" data-wa>Consultar</button>
+      <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="menu-movil" id="menu-movil" hidden>
+    <a href="#casa">La casa</a>
+    <a href="#ambientes">Ambientes</a>
+    <a href="#croquis">Croquis</a>
+    <a href="#fotos">Fotos</a>
+    <a href="#barrio">Barrio</a>
+    <a href="#preguntas">Preguntas</a>
+  </div>
+</nav>
+
+<!-- hero: se completa desde contenido.js -->
+<header class="hero" id="inicio"></header>
+
+<main>
+  <section class="sec sec-casa" id="casa" aria-labelledby="t-casa"></section>
+  <div class="divisor" aria-hidden="true"><div><span class="micro">Siguiente — Ambientes</span></div></div>
+  <section class="sec sec-amb" id="ambientes" aria-labelledby="t-amb"></section>
+  <section class="sec sec-croquis" id="croquis" aria-labelledby="t-croquis"></section>
+  <section class="sec-fotos" id="fotos" aria-labelledby="t-fotos"></section>
+  <section class="sec sec-tiene" id="tiene" aria-labelledby="t-tiene"></section>
+  <section class="sec-comprar" id="comprar" aria-labelledby="t-comprar"></section>
+  <section class="sec sec-barrio" id="barrio" aria-labelledby="t-barrio"></section>
+  <section class="sec sec-faq" id="preguntas" aria-labelledby="t-faq"></section>
+  <section class="editorial" id="editorial" aria-labelledby="t-editorial"></section>
+  <section class="cta" id="contacto" aria-labelledby="t-cta"></section>
+</main>
+
+<footer class="pie" id="pie"></footer>
+
+<!-- botón flotante y cajita de WhatsApp -->
+<button type="button" class="fab" id="fab" data-wa aria-controls="wa" aria-expanded="false">
+  <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg>
+  <span>Consultar</span>
+</button>
+<section class="wa" id="wa" role="dialog" aria-modal="false" aria-labelledby="wa-titulo" hidden></section>
+
+<!-- visor de fotos -->
+<dialog class="visor" id="visor" aria-label="Fotos de la casa"></dialog>
+
+<!-- contenido editable -->
+<script src="contenido.js"></script>
+<!-- animaciones: GSAP y ScrollTrigger -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<!-- armado de la página e interacciones -->
+<script src="js/app.js"></script>
+</body>
+</html>
