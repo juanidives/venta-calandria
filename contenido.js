@@ -27,7 +27,7 @@ window.CASA = {
     ciudad: "Resistencia, Chaco",
     moneda: "USD",
     precio: "[PRECIO]",                 // COMPLETAR. Ej.: "48.000"
-    whatsapp: "549362XXXXXXX",          // COMPLETAR. 549 + 362 + número sin 0 ni 15
+    whatsapp: "5493624872552",          // COMPLETAR. 549 + 362 + número sin 0 ni 15
     terreno: "10 × 50 m",
     terrenoM2: "500",
     cubiertos: "[COMPLETAR]",           // COMPLETAR. Ej.: "95"
