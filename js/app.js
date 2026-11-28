@@ -203,7 +203,7 @@
         '<img src="' + esc(Q.imagen) + '" alt="Croquis de la casa con los ambientes numerados" loading="lazy">' +
         Q.puntos.map(function (p, i) {
           var con = ambIndex(p.ambiente) >= 0;
-          return '<button type="button" class="punto' + (con ? '' : ' sin-foto') + '" data-punto="' + i + '" style="left:' + p.x + '%;top:' + p.y + '%" aria-label="' + esc(p.nombre) + (con ? ': ver foto' : '') + '">' + (i + 1) + '</button>';
+          return '<button type="button" class="punto' + (con ? '' : ' sin-foto') + '" data-punto="' + i + '" style="left:' + Number(p.x) + '%;top:' + Number(p.y) + '%" aria-label="' + esc(p.nombre) + (con ? ': ver foto' : '') + '">' + (i + 1) + '</button>';
         }).join('') +
         '<div class="globo" id="globo" aria-hidden="true"></div>' +
       '</div></div>' +
@@ -281,7 +281,7 @@
     }, 140);
   }
   function abrirVisor(i) {
-    if (typeof visor.showModal !== 'function') { window.open(F.lista[i].src, '_blank'); return; }
+    if (typeof visor.showModal !== 'function') { window.open(F.lista[i].src, '_blank', 'noopener'); return; }
     verFoto(i);
     visor.showModal();
     document.documentElement.style.overflow = 'hidden';
