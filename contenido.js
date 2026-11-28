@@ -14,8 +14,6 @@
    - Las fotos van en la carpeta img/ y se nombran acá con su archivo.
    - "encuadre" mueve el recorte de la foto: "50% 50%" es el centro;
      el segundo número más alto muestra más la parte de abajo.
-   - No publicar con datos privados: sin número de casa, sin nombres
-     de la familia y sin personas en las fotos.
    ===================================================================== */
 
 window.CASA = {
@@ -26,15 +24,15 @@ window.CASA = {
     barrio: "La Liguria",
     ciudad: "Resistencia, Chaco",
     moneda: "USD",
-    precio: "[PRECIO]",                 // COMPLETAR. Ej.: "48.000"
-    whatsapp: "5493624872552",          // COMPLETAR. 549 + 362 + número sin 0 ni 15
+    precio: "[PRECIO]",
+    whatsapp: "5493624872552",
     terreno: "10 × 50 m",
     terrenoM2: "500",
-    cubiertos: "[COMPLETAR]",           // COMPLETAR. Ej.: "95"
+    cubiertos: "[COMPLETAR]",
     dormitorios: "2",
     banos: "1",
-    entrega: "[FECHA DE ENTREGA]",      // COMPLETAR. Ej.: "Marzo 2027"
-    servicios: "[AGUA · LUZ · GAS · CLOACAS]" // COMPLETAR con los que tiene
+    entrega: "[FECHA DE ENTREGA]",
+    servicios: "[AGUA · LUZ · GAS · CLOACAS]"
   },
 
   /* ===== 1. HERO (primera pantalla) ===== */
@@ -97,7 +95,7 @@ window.CASA = {
       },
       {
         id: "living", nombre: "Living", ubicacion: "Al frente",
-        foto: "", encuadre: "50% 50%",               // FALTA FOTO: "img/living.jpg"
+        foto: "", encuadre: "50% 50%",
         alt: "Living",
         texto: "[DESCRIBIR EL LIVING]",
         datos: [["Ubicación", "Al frente"], ["Da a", "[COMPLETAR]"], ["Medidas", "[COMPLETAR]"]]
