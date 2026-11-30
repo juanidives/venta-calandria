@@ -24,7 +24,7 @@ window.CASA = {
     barrio: "La Liguria",
     ciudad: "Resistencia, Chaco",
     moneda: "USD",
-    precio: "[PRECIO]",
+    precio: "50.000",
     whatsapp: "5493624872552",
     terreno: "10 × 50 m",
     terrenoM2: "500",
@@ -37,8 +37,8 @@ window.CASA = {
 
   /* ===== 1. HERO (primera pantalla) ===== */
   hero: {
-    foto: "img/fachada.jpg",
-    encuadre: "50% 62%",
+    foto: "img/frente.jpg",
+    encuadre: "50% 50%",
     lineaSuperior: [
       { titulo: "En venta — Dueño directo", detalle: "Trato directo, sin inmobiliaria" },
       { titulo: "Visitas con día y hora", detalle: "Se coordinan por WhatsApp" }
@@ -61,9 +61,9 @@ window.CASA = {
     etiqueta: "01 — La casa",
     titulo: "Dos dormitorios, garage cubierto y un patio grande con parrilla, en La Liguria.",
     principios: ["Escritura al día", "Trato directo con los dueños", "Entrega: {entrega}"],
-    foto: "img/patio-parrilla.jpg",
-    encuadre: "50% 42%",
-    fotoAlt: "Patio con parrilla de ladrillo y árboles",
+    foto: "img/parrilla.jpg",
+    encuadre: "50% 55%",
+    fotoAlt: "Parrilla de ladrillo en el patio del fondo",
     texto: "Una casa de una planta sobre un terreno de 10 × 50 metros: living y dormitorio al frente, cocina, baño y segundo dormitorio en el medio, comedor al fondo y un patio grande con parrilla. [AGREGAR UNA LÍNEA SOBRE EL ESTADO DE LA CASA]",
     // Ficha de datos. "numero" anima el valor contando desde cero.
     ficha: [
@@ -95,17 +95,24 @@ window.CASA = {
       },
       {
         id: "living", nombre: "Living", ubicacion: "Al frente",
-        foto: "", encuadre: "50% 50%",
-        alt: "Living",
-        texto: "[DESCRIBIR EL LIVING]",
+        foto: "img/living.jpg", encuadre: "50% 55%",
+        alt: "Living con ventana, biblioteca, escritorio y mesa",
+        texto: "Living con ventana amplia, biblioteca y lugar para la mesa y un escritorio.",
         datos: [["Ubicación", "Al frente"], ["Da a", "[COMPLETAR]"], ["Medidas", "[COMPLETAR]"]]
       },
       {
-        id: "dormitorio", nombre: "Dormitorio", ubicacion: "[¿AL FRENTE O EN EL MEDIO?]",
-        foto: "img/dormitorio.jpg", encuadre: "50% 62%",
-        alt: "Dormitorio con placard y aire acondicionado",
-        texto: "Uno de los dos dormitorios. Los dos salen al pequeño corredor que lleva a la cocina y al baño.",
+        id: "dormitorio", nombre: "Dormitorio principal", ubicacion: "[¿AL FRENTE O EN EL MEDIO?]",
+        foto: "img/dormitorio-1.jpg", encuadre: "50% 62%",
+        alt: "Dormitorio con cama de dos plazas y estantes",
+        texto: "Dormitorio con lugar para cama de dos plazas y estantes. Los dos dormitorios salen al pequeño corredor que lleva a la cocina y al baño.",
         datos: [["Dormitorios", "2"], ["Comparten", "Pared"], ["Medidas", "[COMPLETAR]"]]
+      },
+      {
+        id: "dormitorio-2", nombre: "Segundo dormitorio", ubicacion: "[¿AL FRENTE O EN EL MEDIO?]",
+        foto: "img/dormitorio-2.jpg", encuadre: "50% 60%",
+        alt: "Segundo dormitorio con cucheta, cama y cajonera",
+        texto: "Segundo dormitorio, con lugar para cucheta, otra cama y cajonera.",
+        datos: [["Dormitorios", "2"], ["Placard", "[COMPLETAR]"], ["Medidas", "[COMPLETAR]"]]
       },
       {
         id: "cocina", nombre: "Cocina", ubicacion: "En el medio",
@@ -116,21 +123,21 @@ window.CASA = {
       },
       {
         id: "comedor", nombre: "Comedor", ubicacion: "Al fondo",
-        foto: "img/comedor.jpg", encuadre: "50% 55%",
-        alt: "Comedor con mesa y biblioteca",
+        foto: "", encuadre: "50% 55%",               // FALTA FOTO del comedor
+        alt: "Comedor",
         texto: "Comedor al fondo de la casa, con salida al patio de servicio.",
         datos: [["Ubicación", "Al fondo"], ["Sale a", "Patio de servicio"], ["Medidas", "[COMPLETAR]"]]
       },
       {
         id: "parrilla", nombre: "Patio y parrilla", ubicacion: "Al fondo",
-        foto: "img/patio-parrilla.jpg", encuadre: "50% 50%",
-        alt: "Parrilla de ladrillo en el patio",
+        foto: "img/parrilla.jpg", encuadre: "50% 55%",
+        alt: "Parrilla de ladrillo con lugar para la leña",
         texto: "Parrilla de ladrillo en el patio del fondo, con pasto y árboles alrededor.",
         datos: [["Parrilla", "De ladrillo"], ["Piso", "Pasto"], ["Sombra", "Árboles"]]
       },
       {
         id: "fondo", nombre: "Fondo del terreno", ubicacion: "Al fondo",
-        foto: "img/patio-fondo.jpg", encuadre: "50% 58%",
+        foto: "img/fondo.jpg", encuadre: "50% 60%",
         alt: "Fondo del terreno con pasto y palmeras",
         texto: "El terreno tiene 50 metros de fondo: un parque grande con pasto, palmeras y árboles.",
         datos: [["Terreno", "10 × 50 m"], ["Superficie", "500 m²"], ["Cerco", "Muro de ladrillo"]]
@@ -163,7 +170,7 @@ window.CASA = {
       { nombre: "Dormitorio", x: 32.9, y: 38.1, ambiente: "dormitorio" },
       { nombre: "Baño", x: 55.7, y: 38.1, ambiente: "" },
       { nombre: "Cocina", x: 84.8, y: 38.1, ambiente: "cocina" },
-      { nombre: "Comedor", x: 55.7, y: 27.7, ambiente: "comedor" },
+      { nombre: "Comedor", x: 55.7, y: 27.7, ambiente: "" },
       { nombre: "Patio de servicio", x: 31.6, y: 27.2, ambiente: "" },
       { nombre: "Parrilla", x: 17.0, y: 13.0, ambiente: "parrilla" },
       { nombre: "Fondo del terreno", x: 80.0, y: 16.5, ambiente: "fondo" }
@@ -176,13 +183,18 @@ window.CASA = {
     titulo: "Todas las fotos.",
     texto: "Tocá una para verla grande. Con las flechas pasás a la siguiente.",
     lista: [
-      { src: "img/fachada.jpg", nombre: "Frente", alt: "Frente de la casa con jardín y reja", ancha: true },
-      { src: "img/patio-parrilla.jpg", nombre: "Parrilla", alt: "Parrilla de ladrillo en el patio" },
-      { src: "img/patio-fondo.jpg", nombre: "Fondo", alt: "Fondo del terreno con palmeras" },
-      { src: "img/cocina.jpg", nombre: "Cocina", alt: "Cocina con mesada y bacha" },
-      { src: "img/comedor.jpg", nombre: "Comedor", alt: "Comedor con mesa y biblioteca" },
-      { src: "img/dormitorio.jpg", nombre: "Dormitorio", alt: "Dormitorio con aire acondicionado" },
-      { src: "img/dormitorio-placard.jpg", nombre: "Dormitorio", alt: "Dormitorio con placard" },
+      { src: "img/frente.jpg", nombre: "Frente", alt: "Frente de la casa con galería, cochera y jardín", ancha: true },
+      { src: "img/fachada.jpg", nombre: "Desde la calle", alt: "Frente de la casa con jardín y reja", ancha: true },
+      { src: "img/living.jpg", nombre: "Living", alt: "Living con ventana, biblioteca y escritorio", ancha: true },
+      { src: "img/living-2.jpg", nombre: "Living", alt: "Living con mesa, biblioteca y mueble" },
+      { src: "img/cocina.jpg", nombre: "Cocina", alt: "Cocina con mesada, bacha y campana" },
+      { src: "img/dormitorio-1.jpg", nombre: "Dormitorio principal", alt: "Dormitorio con cama de dos plazas" },
+      { src: "img/dormitorio-2.jpg", nombre: "Segundo dormitorio", alt: "Segundo dormitorio con cucheta", ancha: true },
+      { src: "img/dormitorio-2b.jpg", nombre: "Segundo dormitorio", alt: "Segundo dormitorio con cucheta y cajonera" },
+      { src: "img/parrilla.jpg", nombre: "Parrilla", alt: "Parrilla de ladrillo con lugar para la leña", ancha: true },
+      { src: "img/parrilla-2.jpg", nombre: "Patio y parrilla", alt: "Patio con parrilla y árboles" },
+      { src: "img/fondo.jpg", nombre: "Fondo", alt: "Fondo del terreno con pasto y palmeras", ancha: true },
+      { src: "img/fondo-2.jpg", nombre: "Fondo", alt: "Patio del fondo con muro de ladrillo" },
       { src: "img/garage.jpg", nombre: "Garage", alt: "Garage cubierto" }
     ]
   },
@@ -194,7 +206,7 @@ window.CASA = {
     texto: "Todo en una planta, con un fondo de 50 metros para usar todo el año.",
     grupos: [
       {
-        titulo: "Adentro", foto: "img/comedor.jpg", encuadre: "50% 50%", alt: "Comedor",
+        titulo: "Adentro", foto: "img/living-2.jpg", encuadre: "50% 50%", alt: "Living con mesa y biblioteca",
         items: [
           { nombre: "Living al frente", detalle: "Sobre la calle, a la entrada", dato: "Al frente" },
           { nombre: "Dos dormitorios", detalle: "Uno al frente y otro en el medio", dato: "Comparten pared" },
@@ -204,11 +216,11 @@ window.CASA = {
         ]
       },
       {
-        titulo: "Afuera", foto: "img/patio-fondo.jpg", encuadre: "50% 45%", alt: "Patio del fondo",
+        titulo: "Afuera", foto: "img/fondo-2.jpg", encuadre: "50% 45%", alt: "Patio del fondo",
         items: [
           { nombre: "Patio grande con árboles", detalle: "El terreno tiene 50 metros de fondo", dato: "10 × 50 m" },
           { nombre: "Parrilla de ladrillo", detalle: "En el patio del fondo", dato: "Al fondo" },
-          { nombre: "Garage cubierto", detalle: "Al costado de la casa, con portón", dato: "Cubierto" },
+          { nombre: "Cochera cubierta para 2 autos", detalle: "Al costado de la casa, con portón", dato: "2 autos" },
           { nombre: "Patio de servicio con lavadero", detalle: "Entre el garage y el comedor", dato: "Lavadero" },
           { nombre: "Jardín al frente con reja", detalle: "Sobre Calle Calandria", dato: "Reja" }
         ]
@@ -263,7 +275,7 @@ window.CASA = {
 
   /* ===== 10. CIERRE (foto grande + llamado) ===== */
   cierre: {
-    foto: "img/patio-fondo.jpg", encuadre: "50% 22%",
+    foto: "img/fondo.jpg", encuadre: "50% 50%",
     fotoAlt: "Fondo del terreno con palmeras",
     fotoEtiqueta: "La Liguria — Resistencia",
     fotoTitulo: "Un fondo de 50 metros.",
