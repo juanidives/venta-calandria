@@ -26,9 +26,9 @@ window.CASA = {
     moneda: "USD",
     precio: "50.000",
     whatsapp: "5493624872552",
-    terreno: "10 × 50 m",
-    terrenoM2: "500",
-    cubiertos: "[COMPLETAR]",
+    terreno: "10 × 32 m",
+    terrenoM2: "320",
+    cubiertos: "100",
     dormitorios: "2",
     banos: "1",
     entrega: "[FECHA DE ENTREGA]",
@@ -45,12 +45,12 @@ window.CASA = {
     ],
     etiqueta: "La Liguria — Resistencia, Chaco",
     titulo: ["Calle Calandria", "al 700."],          // cada elemento es una línea
-    bajada: "Casa con patio grande, garage cubierto y dos dormitorios, sobre un terreno de 10 × 50 metros.",
+    bajada: "Casa con patio grande, garage cubierto y dos dormitorios, sobre un terreno de 320 m².",
     // La barra de vidrio dorado. "ir" es la sección a la que lleva al tocarla.
     barra: [
       { etiqueta: "Barrio", valor: "La Liguria", ir: "#barrio" },
       { etiqueta: "Ambientes", valor: "2 dormitorios", ir: "#ambientes" },
-      { etiqueta: "Terreno", valor: "10 × 50 m", ir: "#croquis" },
+      { etiqueta: "Terreno", valor: "320 m²", ir: "#croquis" },
       { etiqueta: "Precio", valor: "{moneda} {precio}", ir: "#contacto" }
     ],
     boton: "Consultar por WhatsApp"
@@ -64,11 +64,11 @@ window.CASA = {
     foto: "img/parrilla.jpg",
     encuadre: "50% 55%",
     fotoAlt: "Parrilla de ladrillo en el patio del fondo",
-    texto: "Una casa de una planta sobre un terreno de 10 × 50 metros: living y dormitorio al frente, cocina, baño y segundo dormitorio en el medio, comedor al fondo y un patio grande con parrilla. [AGREGAR UNA LÍNEA SOBRE EL ESTADO DE LA CASA]",
+    texto: "Una casa de una planta con 100 m² cubiertos, sobre un terreno de 320 m²: living y dormitorio al frente, cocina, baño y segundo dormitorio en el medio, comedor al fondo y un patio grande con parrilla. [AGREGAR UNA LÍNEA SOBRE EL ESTADO DE LA CASA]",
     // Ficha de datos. "numero" anima el valor contando desde cero.
     ficha: [
-      { etiqueta: "Terreno", valor: "500", unidad: "m²", detalle: "10 × 50 m", numero: true },
-      { etiqueta: "Superficie cubierta", valor: "{cubiertos}", unidad: "m²", detalle: "Según plano" },
+      { etiqueta: "Terreno", valor: "320", unidad: "m²", detalle: "10 × 32 m", numero: true },
+      { etiqueta: "Superficie cubierta", valor: "{cubiertos}", unidad: "m²", detalle: "Todo en una planta", numero: true },
       { etiqueta: "Dormitorios", valor: "2", detalle: "Uno al frente", numero: true },
       { etiqueta: "Baño", valor: "1", detalle: "Sobre el corredor", numero: true },
       { etiqueta: "Garage", valor: "Cubierto", detalle: "Al costado de la casa" },
@@ -139,15 +139,15 @@ window.CASA = {
         id: "fondo", nombre: "Fondo del terreno", ubicacion: "Al fondo",
         foto: "img/fondo.jpg", encuadre: "50% 60%",
         alt: "Fondo del terreno con pasto y palmeras",
-        texto: "El terreno tiene 50 metros de fondo: un parque grande con pasto, palmeras y árboles.",
-        datos: [["Terreno", "10 × 50 m"], ["Superficie", "500 m²"], ["Cerco", "Muro de ladrillo"]]
+        texto: "Al fondo, un patio grande con pasto, palmeras y árboles.",
+        datos: [["Terreno", "10 × 32 m"], ["Superficie", "320 m²"], ["Cerco", "Muro de ladrillo"]]
       },
       {
         id: "garage", nombre: "Garage", ubicacion: "Al costado",
         foto: "img/garage.jpg", encuadre: "50% 55%",
         alt: "Garage cubierto",
         texto: "Garage cubierto y largo, al costado de la casa, con entrada desde la calle.",
-        datos: [["Tipo", "Cubierto"], ["Ubicación", "Al costado"], ["Autos", "[COMPLETAR]"]]
+        datos: [["Tipo", "Cubierto"], ["Ubicación", "Al costado"], ["Autos", "2"]]
       }
     ]
   },
@@ -203,7 +203,7 @@ window.CASA = {
   tiene: {
     etiqueta: "05 — Lo que tiene",
     titulo: "Adentro y afuera.",
-    texto: "Todo en una planta, con un fondo de 50 metros para usar todo el año.",
+    texto: "Todo en una planta, con un patio grande para usar todo el año.",
     grupos: [
       {
         titulo: "Adentro", foto: "img/living-2.jpg", encuadre: "50% 50%", alt: "Living con mesa y biblioteca",
@@ -218,7 +218,7 @@ window.CASA = {
       {
         titulo: "Afuera", foto: "img/fondo-2.jpg", encuadre: "50% 45%", alt: "Patio del fondo",
         items: [
-          { nombre: "Patio grande con árboles", detalle: "El terreno tiene 50 metros de fondo", dato: "10 × 50 m" },
+          { nombre: "Patio grande con árboles", detalle: "Pasto, palmeras y árboles", dato: "320 m²" },
           { nombre: "Parrilla de ladrillo", detalle: "En el patio del fondo", dato: "Al fondo" },
           { nombre: "Cochera cubierta para 2 autos", detalle: "Al costado de la casa, con portón", dato: "2 autos" },
           { nombre: "Patio de servicio con lavadero", detalle: "Entre el garage y el comedor", dato: "Lavadero" },
@@ -278,7 +278,7 @@ window.CASA = {
     foto: "img/fondo.jpg", encuadre: "50% 50%",
     fotoAlt: "Fondo del terreno con palmeras",
     fotoEtiqueta: "La Liguria — Resistencia",
-    fotoTitulo: "Un fondo de 50 metros.",
+    fotoTitulo: "Pasto, palmeras y parrilla.",
     etiqueta: "Visitas con día y hora acordados",
     titulo: "¿Querés conocerla?",
     texto: "Escribinos por WhatsApp. Respondemos los dueños, sin intermediarios.",
