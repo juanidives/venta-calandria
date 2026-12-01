@@ -248,13 +248,34 @@ window.CASA = {
     titulo: "La Liguria, Resistencia.",
     foto: "img/fachada.jpg", encuadre: "50% 40%",
     fotoEtiqueta: "Calle Calandria al 700 — La Liguria",
-    texto: "[DOS LÍNEAS SOBRE LA ZONA: CÓMO SON LAS CALLES, QUÉ HAY CERCA, CÓMO SE LLEGA AL CENTRO]",
-    // Lugares cercanos: minutos y nombre.
-    lugares: [
-      { min: "[X] min", nombre: "[Escuela o jardín]" },
-      { min: "[X] min", nombre: "[Parada de colectivo · línea]" },
-      { min: "[X] min", nombre: "[Supermercado o almacén]" },
-      { min: "[X] min", nombre: "Centro de Resistencia, en auto" }
+    texto: "Barrio residencial tranquilo y familiar, de calles internas con poco tránsito y vecinos de toda la vida. Escuelas, jardines, supermercados y plazas a pocas cuadras, y salida directa por Av. 9 de Julio y Av. Paraguay hacia el centro de Resistencia y Barranqueras.",
+    // Lo que hay cerca, por grupo. "min" es a pie, salvo que diga otra cosa.
+    cercaTitulo: "Qué hay cerca",
+    cercaNota: "Minutos a pie desde la casa",
+    cerca: [
+      { grupo: "Escuelas y jardines", lugares: [
+        { nombre: "E.E.P. N.º 319 «Juan Manuel Rossi»", detalle: "Aristóbulo del Valle 195 · con jardín anexo", min: "10 min" },
+        { nombre: "E.E.P. N.º 626", detalle: "Av. Paraguay 4210", min: "8 min" },
+        { nombre: "Jardín Maternal N.º 43", detalle: "Av. 9 de Julio 3148", min: "15 min" }
+      ] },
+      { grupo: "Colectivos", lugares: [
+        { nombre: "Av. 9 de Julio y Aliso", detalle: "Líneas 101, 106, 110 y 122, y ramales urbanos e interurbanos", min: "5 min" },
+        { nombre: "Diagonal Eva Perón 55", detalle: "Líneas 101 y 110, y ramales interurbanos", min: "5 min" }
+      ] },
+      { grupo: "Supermercados", lugares: [
+        { nombre: "Supermercado Tresson", min: "3 min" },
+        { nombre: "Supermercado San Martín", min: "5 min" }
+      ] },
+      { grupo: "Plazas", lugares: [
+        { nombre: "Plazoleta de los Enamorados", min: "4 min" },
+        { nombre: "Plaza de la Integración", detalle: "Av. 9 de Julio y España", min: "8 min" }
+      ] },
+      { grupo: "Salud", lugares: [
+        { nombre: "Centro Comunitario B° La Liguria", detalle: "Atención sanitaria", min: "12 min" }
+      ] },
+      { grupo: "Al centro", lugares: [
+        { nombre: "Plaza 25 de Mayo y microcentro", detalle: "Directo por Av. 9 de Julio", min: "13 min en auto" }
+      ] }
     ],
     mapa: "https://www.google.com/maps/search/?api=1&query=Calandria+700+Resistencia+Chaco",
     botonMapa: "Ver la zona en el mapa"

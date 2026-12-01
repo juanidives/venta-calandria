@@ -345,14 +345,21 @@
         '<span class="chip-claro micro">' + t(B.fotoEtiqueta) + '</span></div>' +
       '<div class="barrio-txt revela"><span class="micro et">' + t(B.etiqueta) + '</span>' +
         '<h2 class="h2" id="t-barrio">' + t(B.titulo) + '</h2><p class="p">' + t(B.texto) + '</p>' +
-        '<div class="lugares">' + B.lugares.map(function (l) {
-          return '<div class="lugar"><span class="micro">' + t(l.min) + '</span><span class="guion">—</span><span>' + t(l.nombre) + '</span></div>';
-        }).join('') + '</div>' +
         '<div class="barrio-botones">' +
           '<a class="btn btn-borde" href="' + esc(B.mapa) + '" target="_blank" rel="noopener">' + ic('pin', 15) + t(B.botonMapa) + '</a>' +
           '<button type="button" class="link link-suave link-btn" data-wa>Consultar por WhatsApp</button>' +
         '</div>' +
       '</div>' +
+    '</div>' +
+    /* lo que hay cerca, agrupado */
+    '<div class="wrap cerca">' +
+      '<div class="cerca-cab revela"><h3 class="cerca-t">' + t(B.cercaTitulo) + '</h3><span class="micro">' + t(B.cercaNota) + '</span></div>' +
+      '<div class="cerca-grid">' + B.cerca.map(function (g) {
+        return '<div class="cerca-g revela"><span class="micro">' + t(g.grupo) + '</span><ul>' + g.lugares.map(function (l) {
+          return '<li><span class="cerca-n">' + t(l.nombre) + (l.detalle ? '<small>' + t(l.detalle) + '</small>' : '') + '</span>' +
+            '<span class="cerca-m">' + t(l.min) + '</span></li>';
+        }).join('') + '</ul></div>';
+      }).join('') + '</div>' +
     '</div>';
 
   /* ===================================================================

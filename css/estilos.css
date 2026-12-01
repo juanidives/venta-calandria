@@ -597,16 +597,27 @@ mark.pend {
 }
 .barrio-txt { padding-left: clamp(0px, 4vw, 64px); max-width: 520px; }
 .barrio-txt h2 { margin-bottom: 22px; }
-.lugares { border-top: 1px solid var(--line); padding-top: 24px; margin: 32px 0 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 18px 16px; }
-.lugar { display: flex; align-items: baseline; gap: 8px; }
-.lugar .micro { color: var(--sec); flex: none; }
-.lugar .guion { color: rgba(87, 83, 78, 0.4); font-size: 10px; }
-.lugar span:last-child { font-size: 14px; color: var(--ink); }
-.barrio-botones { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
+.barrio-botones { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; margin-top: 36px; }
+.cerca { margin-top: clamp(56px, 7vw, 104px); }
+.cerca-cab { display: flex; justify-content: space-between; align-items: baseline; gap: 8px 24px; flex-wrap: wrap; padding-bottom: 20px; border-bottom: 1px solid var(--ink); }
+.cerca-t { font-family: var(--serif); font-weight: 400; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.1; letter-spacing: -0.01em; margin: 0; }
+.cerca-cab .micro { color: var(--sec); }
+.cerca-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: clamp(28px, 3.5vw, 56px); }
+.cerca-g { padding: 28px 0 22px; border-bottom: 1px solid var(--line); }
+.cerca-g > .micro { display: block; color: var(--copper-d); margin-bottom: 8px; }
+.cerca-g ul { list-style: none; margin: 0; padding: 0; }
+.cerca-g li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 11px 0; }
+.cerca-g li + li { border-top: 1px solid rgba(28, 25, 23, 0.06); }
+.cerca-n { min-width: 0; font-size: 15px; line-height: 1.4; color: var(--ink); }
+.cerca-n small { display: block; margin-top: 3px; font-size: 13px; line-height: 1.45; color: var(--sec); }
+.cerca-m { flex: none; font-size: 13px; color: var(--sec); white-space: nowrap; font-variant-numeric: tabular-nums; }
 @media (max-width: 960px) {
   .barrio { grid-template-columns: 1fr; }
   .barrio-txt { padding-left: 0; }
-  .lugares { grid-template-columns: 1fr; }
+  .cerca-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .cerca-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* ---------- 08 preguntas ---------- */
