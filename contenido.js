@@ -64,14 +64,14 @@ window.CASA = {
     foto: "img/parrilla.jpg",
     encuadre: "50% 55%",
     fotoAlt: "Parrilla de ladrillo en el patio del fondo",
-    texto: "Una casa de una planta con 100 m² cubiertos, sobre un terreno de 320 m²: living y dormitorio al frente, cocina, baño y segundo dormitorio en el medio, comedor al fondo y un patio grande con parrilla. [AGREGAR UNA LÍNEA SOBRE EL ESTADO DE LA CASA]",
+    texto: "Una casa de una planta con 100 m² cubiertos entre casa, garage, porch y patio cubierto, sobre un terreno de 320 m²: living y dormitorio al frente, cocina, baño y segundo dormitorio en el medio, comedor y patio cubierto con lavadero al fondo, y un patio de unos 190 m² con parrilla. [AGREGAR UNA LÍNEA SOBRE EL ESTADO DE LA CASA]",
     // Ficha de datos. "numero" anima el valor contando desde cero.
     ficha: [
       { etiqueta: "Terreno", valor: "320", unidad: "m²", detalle: "10 × 32 m", numero: true },
-      { etiqueta: "Superficie cubierta", valor: "{cubiertos}", unidad: "m²", detalle: "Todo en una planta", numero: true },
+      { etiqueta: "Superficie cubierta", valor: "{cubiertos}", unidad: "m²", detalle: "Casa 59 m² + garage", numero: true },
       { etiqueta: "Dormitorios", valor: "2", detalle: "Uno al frente", numero: true },
       { etiqueta: "Baño", valor: "1", detalle: "Sobre el corredor", numero: true },
-      { etiqueta: "Garage", valor: "Cubierto", detalle: "Al costado de la casa" },
+      { etiqueta: "Garage", valor: "Cubierto", detalle: "2 autos en fila" },
       { etiqueta: "Servicios", valor: "{servicios}", chico: true, detalle: "Conexiones de la casa" }
     ],
     enlace: { texto: "Ver cómo se distribuye", ir: "#croquis" }
@@ -91,42 +91,42 @@ window.CASA = {
         foto: "img/fachada.jpg", encuadre: "50% 55%",
         alt: "Frente de la casa con jardín y reja",
         texto: "Jardín al frente con reja sobre Calle Calandria. Desde el jardín se entra al living; el garage tiene su propia entrada.",
-        datos: [["Ubicación", "Sobre la calle"], ["Cierre", "Reja"], ["Medidas", "[COMPLETAR]"]]
+        datos: [["Ubicación", "Sobre la calle"], ["Cierre", "Reja"], ["Fondo", "3 m"]]
       },
       {
         id: "living", nombre: "Living", ubicacion: "Al frente",
         foto: "img/living.jpg", encuadre: "50% 55%",
         alt: "Living con ventana, biblioteca, escritorio y mesa",
         texto: "Living con ventana amplia, biblioteca y lugar para la mesa y un escritorio.",
-        datos: [["Ubicación", "Al frente"], ["Da a", "[COMPLETAR]"], ["Medidas", "[COMPLETAR]"]]
+        datos: [["Ubicación", "Al frente"], ["Da a", "El jardín"], ["Medidas", "3,10 × 4,15 m"]]
       },
       {
         id: "dormitorio", nombre: "Dormitorio principal", ubicacion: "[¿AL FRENTE O EN EL MEDIO?]",
         foto: "img/dormitorio-1.jpg", encuadre: "50% 62%",
         alt: "Dormitorio con cama de dos plazas y estantes",
         texto: "Dormitorio con lugar para cama de dos plazas y estantes. Los dos dormitorios salen al pequeño corredor que lleva a la cocina y al baño.",
-        datos: [["Dormitorios", "2"], ["Comparten", "Pared"], ["Medidas", "[COMPLETAR]"]]
+        datos: [["Dormitorios", "2"], ["Placard", "Sí"], ["Medidas", "2,70 × 3 m"]]
       },
       {
         id: "dormitorio-2", nombre: "Segundo dormitorio", ubicacion: "[¿AL FRENTE O EN EL MEDIO?]",
         foto: "img/dormitorio-2.jpg", encuadre: "50% 60%",
         alt: "Segundo dormitorio con cucheta, cama y cajonera",
         texto: "Segundo dormitorio, con lugar para cucheta, otra cama y cajonera.",
-        datos: [["Dormitorios", "2"], ["Placard", "[COMPLETAR]"], ["Medidas", "[COMPLETAR]"]]
+        datos: [["Dormitorios", "2"], ["Placard", "Sí"], ["Medidas", "2,70 × 3 m"]]
       },
       {
         id: "cocina", nombre: "Cocina", ubicacion: "En el medio",
         foto: "img/cocina.jpg", encuadre: "50% 58%",
         alt: "Cocina con mesada, bacha y campana",
         texto: "Cocina con mesada, bacha, campana y lugar para la cocina. Queda pegada al comedor.",
-        datos: [["Mesada", "Con bacha"], ["Junto a", "Comedor"], ["Medidas", "[COMPLETAR]"]]
+        datos: [["Mesada", "Con bacha"], ["Junto a", "Comedor"], ["Medidas", "2 × 3 m"]]
       },
       {
         id: "comedor", nombre: "Comedor", ubicacion: "Al fondo",
         foto: "", encuadre: "50% 55%",               // FALTA FOTO del comedor
         alt: "Comedor",
-        texto: "Comedor al fondo de la casa, con salida al patio de servicio.",
-        datos: [["Ubicación", "Al fondo"], ["Sale a", "Patio de servicio"], ["Medidas", "[COMPLETAR]"]]
+        texto: "Comedor al fondo de la casa, con salida al patio trasero cubierto.",
+        datos: [["Ubicación", "Al fondo"], ["Sale a", "Patio cubierto"], ["Techo", "Losa"]]
       },
       {
         id: "parrilla", nombre: "Patio y parrilla", ubicacion: "Al fondo",
@@ -139,15 +139,15 @@ window.CASA = {
         id: "fondo", nombre: "Fondo del terreno", ubicacion: "Al fondo",
         foto: "img/fondo.jpg", encuadre: "50% 60%",
         alt: "Fondo del terreno con pasto y palmeras",
-        texto: "Al fondo, un patio grande con pasto, palmeras y árboles.",
-        datos: [["Terreno", "10 × 32 m"], ["Superficie", "320 m²"], ["Cerco", "Muro de ladrillo"]]
+        texto: "Al fondo, un patio de unos 190 m² con pasto, palmeras y árboles.",
+        datos: [["Terreno", "10 × 32 m"], ["Patio", "≈ 10 × 19 m"], ["Cerco", "Muro de ladrillo"]]
       },
       {
         id: "garage", nombre: "Garage", ubicacion: "Al costado",
         foto: "img/garage.jpg", encuadre: "50% 55%",
         alt: "Garage cubierto",
-        texto: "Garage cubierto y largo, al costado de la casa, con entrada desde la calle.",
-        datos: [["Tipo", "Cubierto"], ["Ubicación", "Al costado"], ["Autos", "2"]]
+        texto: "Garage cubierto de casi 10 metros de largo, al costado de la casa, con entrada desde la calle. Entran dos autos en fila.",
+        datos: [["Medidas", "2,60 × 9,85 m"], ["Ubicación", "Al costado"], ["Autos", "2, en fila"]]
       }
     ]
   },
@@ -161,19 +161,19 @@ window.CASA = {
     titulo: "Cómo se distribuye.",
     texto: "Una planta, de la calle hasta el fondo. Tocá un número para ver la foto de ese lugar.",
     imagen: "img/croquis.png",
-    nota: "Croquis orientativo, sin escala. Las medidas se confirman con el plano.",
+    nota: "Croquis a escala, con las medidas del plano de la casa.",
     puntos: [
-      { nombre: "Frente y jardín", x: 33.2, y: 72.0, ambiente: "frente" },
-      { nombre: "Living", x: 55.7, y: 59.9, ambiente: "living" },
-      { nombre: "Dormitorio al frente", x: 32.9, y: 59.9, ambiente: "" },
-      { nombre: "Garage", x: 13.9, y: 38.1, ambiente: "garage" },
-      { nombre: "Dormitorio", x: 32.9, y: 38.1, ambiente: "dormitorio" },
-      { nombre: "Baño", x: 55.7, y: 38.1, ambiente: "" },
-      { nombre: "Cocina", x: 84.8, y: 38.1, ambiente: "cocina" },
-      { nombre: "Comedor", x: 55.7, y: 27.7, ambiente: "" },
-      { nombre: "Patio de servicio", x: 31.6, y: 27.2, ambiente: "" },
-      { nombre: "Parrilla", x: 17.0, y: 13.0, ambiente: "parrilla" },
-      { nombre: "Fondo del terreno", x: 80.0, y: 16.5, ambiente: "fondo" }
+      { nombre: "Frente y jardín", x: 37.0, y: 69.0, ambiente: "frente" },
+      { nombre: "Living", x: 63.1, y: 44.3, ambiente: "living" },
+      { nombre: "Dormitorio al frente", x: 37.0, y: 44.3, ambiente: "" },
+      { nombre: "Garage", x: 17.1, y: 15.4, ambiente: "garage" },
+      { nombre: "Dormitorio", x: 37.0, y: 26.3, ambiente: "dormitorio" },
+      { nombre: "Baño", x: 60.4, y: 26.0, ambiente: "" },
+      { nombre: "Cocina", x: 79.1, y: 26.3, ambiente: "cocina" },
+      { nombre: "Comedor", x: 65.6, y: 15.4, ambiente: "" },
+      { nombre: "Patio cubierto", x: 35.9, y: 14.0, ambiente: "" },
+      { nombre: "Parrilla", x: 19.6, y: 7.6, ambiente: "parrilla" },
+      { nombre: "Fondo del terreno", x: 76.6, y: 7.6, ambiente: "fondo" }
     ]
   },
 
@@ -211,17 +211,17 @@ window.CASA = {
           { nombre: "Living al frente", detalle: "Sobre la calle, a la entrada", dato: "Al frente" },
           { nombre: "Dos dormitorios", detalle: "Uno al frente y otro en el medio", dato: "Comparten pared" },
           { nombre: "Cocina con mesada y bacha", detalle: "Con campana, pegada al comedor", dato: "En el medio" },
-          { nombre: "Comedor", detalle: "Con salida al patio de servicio", dato: "Al fondo" },
+          { nombre: "Comedor", detalle: "Sale al patio cubierto", dato: "Al fondo" },
           { nombre: "Baño", detalle: "Sobre el corredor", dato: "1 baño" }
         ]
       },
       {
         titulo: "Afuera", foto: "img/fondo-2.jpg", encuadre: "50% 45%", alt: "Patio del fondo",
         items: [
-          { nombre: "Patio grande con árboles", detalle: "Pasto, palmeras y árboles", dato: "320 m²" },
+          { nombre: "Patio grande con árboles", detalle: "Pasto, palmeras y árboles", dato: "≈ 190 m²" },
           { nombre: "Parrilla de ladrillo", detalle: "En el patio del fondo", dato: "Al fondo" },
-          { nombre: "Cochera cubierta para 2 autos", detalle: "Al costado de la casa, con portón", dato: "2 autos" },
-          { nombre: "Patio de servicio con lavadero", detalle: "Entre el garage y el comedor", dato: "Lavadero" },
+          { nombre: "Cochera cubierta para 2 autos", detalle: "En fila, al costado de la casa, con portón", dato: "9,85 m" },
+          { nombre: "Patio trasero cubierto", detalle: "Con lavadero, entre el garage y el comedor", dato: "Techado" },
           { nombre: "Jardín al frente con reja", detalle: "Sobre Calle Calandria", dato: "Reja" }
         ]
       }
