@@ -31,8 +31,8 @@ window.CASA = {
     cubiertos: "100",
     dormitorios: "2",
     banos: "1",
-    entrega: "[FECHA DE ENTREGA]",
-    servicios: "[AGUA · LUZ · GAS · CLOACAS]"
+    entrega: "al firmar la escritura",
+    servicios: "Agua corriente, luz y cloaca"
   },
 
   /* ===== 1. HERO (primera pantalla) ===== */
@@ -64,14 +64,14 @@ window.CASA = {
     foto: "img/parrilla.jpg",
     encuadre: "50% 55%",
     fotoAlt: "Parrilla de ladrillo en el patio del fondo",
-    texto: "Una casa de una planta con 100 m² cubiertos entre casa, garage, porch y patio cubierto, sobre un terreno de 320 m²: living y dormitorio al frente, cocina, baño y segundo dormitorio en el medio, comedor y patio cubierto con lavadero al fondo, y un patio de unos 190 m² con parrilla. [AGREGAR UNA LÍNEA SOBRE EL ESTADO DE LA CASA]",
+    texto: "Una casa de una planta con 100 m² cubiertos entre casa, garage, porch y patio cubierto, sobre un terreno de 320 m²: living y dormitorio al frente, cocina, baño y segundo dormitorio en el medio, comedor y patio cubierto con lavadero al fondo, y un patio de unos 190 m² con parrilla.",
     // Ficha de datos. "numero" anima el valor contando desde cero.
     ficha: [
       { etiqueta: "Terreno", valor: "320", unidad: "m²", detalle: "10 × 32 m", numero: true },
       { etiqueta: "Superficie cubierta", valor: "{cubiertos}", unidad: "m²", detalle: "Casa 59 m² + garage", numero: true },
       { etiqueta: "Dormitorios", valor: "2", detalle: "Uno al frente", numero: true },
       { etiqueta: "Baño", valor: "1", detalle: "Sobre el corredor", numero: true },
-      { etiqueta: "Garage", valor: "Cubierto", detalle: "2 autos en fila" },
+      { etiqueta: "Garage", valor: "Cubierto", chico: true, detalle: "2 autos en fila" },
       { etiqueta: "Servicios", valor: "{servicios}", chico: true, detalle: "Conexiones de la casa" }
     ],
     enlace: { texto: "Ver cómo se distribuye", ir: "#croquis" }
@@ -237,9 +237,9 @@ window.CASA = {
       { titulo: "Nos escribís", texto: "Por WhatsApp, contándonos qué buscás y cómo pensás pagar." },
       { titulo: "La visitás", texto: "Acordamos día y hora para que la recorras con tiempo." },
       { titulo: "Reservás con una seña", texto: "Se firma un recibo de seña con el precio y la fecha de escritura." },
-      { titulo: "Firmás la escritura", texto: "Ante escribano, con la documentación al día. La entrega se hace según lo acordado." }
+      { titulo: "Firmás la escritura", texto: "Ante escribano, con la documentación al día. Ahí se entregan las llaves, salvo que acordemos otra fecha." }
     ],
-    nota: "¿Vas con crédito hipotecario? Llegá con la preaprobación del banco: así la seña y la escritura se coordinan sin apuro. [CONFIRMAR QUE SE ACEPTA CRÉDITO]"
+    nota: "Aceptamos crédito hipotecario. Llegá con la preaprobación del banco: así la seña y la escritura se coordinan sin apuro."
   },
 
   /* ===== 8. BARRIO ===== */
@@ -286,11 +286,11 @@ window.CASA = {
     etiqueta: "08 — Preguntas",
     titulo: "Lo que todos preguntan.",
     lista: [
-      { p: "¿Se puede comprar con crédito hipotecario?", r: "[CONFIRMAR] Sí. La escritura está al día, así que se puede comprar con crédito. Conviene llegar con la preaprobación del banco." },
+      { p: "¿Se puede comprar con crédito hipotecario?", r: "Sí, aceptamos crédito hipotecario y la escritura está al día. La aprobación depende del banco, así que conviene llegar con la preaprobación." },
       { p: "¿La documentación está en orden?", r: "Sí. La escritura está inscripta y al día." },
-      { p: "¿Cuándo se entrega?", r: "{entrega}. La fecha exacta queda escrita en el recibo de seña." },
+      { p: "¿Cuándo se entrega?", r: "Las llaves se entregan {entrega}, como indica el Código Civil y Comercial (art. 1139), salvo que acordemos otra fecha por escrito." },
       { p: "¿Cómo coordino una visita?", r: "Escribinos por WhatsApp desde esta página y acordamos día y hora." },
-      { p: "¿Qué gastos tiene la compra?", r: "[COMPLETAR: escribano, impuestos y quién paga cada uno]" }
+      { p: "¿Qué gastos tiene la compra?", r: "Se reparten según la ley vigente, salvo que acordemos otra cosa por escrito. En general, el comprador paga los honorarios del escribano y los gastos de su escritura, y los vendedores, los de verificar el título y las deudas de la casa. Conviene pedirle el detalle al escribano antes de firmar." }
     ]
   },
 
