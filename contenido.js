@@ -40,12 +40,12 @@ window.CASA = {
     foto: "img/frente.jpg",
     encuadre: "50% 50%",
     lineaSuperior: [
-      { titulo: "En venta — Dueño directo", detalle: "Trato directo, sin inmobiliaria" },
+      { titulo: "Escritura al día", detalle: "Inscripta y en orden" },
       { titulo: "Visitas con día y hora", detalle: "Se coordinan por WhatsApp" }
     ],
     etiqueta: "La Liguria — Resistencia, Chaco",
-    titulo: ["Calle Calandria", "al 700."],          // cada elemento es una línea
-    bajada: "Casa con patio grande, garage cubierto y dos dormitorios, sobre un terreno de 320 m².",
+    titulo: ["Venta", "Dueño Directo."],          // cada elemento es una línea
+    bajada: "Calle Calandria al 700, La Liguria. Casa con dos dormitorios, patio grande y garage cubierto, sobre un terreno de 320 m².",
     // La barra de vidrio dorado. "ir" es la sección a la que lleva al tocarla.
     barra: [
       { etiqueta: "Barrio", valor: "La Liguria", ir: "#barrio" },

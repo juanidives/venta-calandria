@@ -154,6 +154,11 @@ mark.pend {
   }
   .nav.menu-abierto { background: rgba(255, 255, 255, 0.97); }
 }
+@media (max-width: 480px) {
+  .nav-in { padding: 0 12px 0 16px; column-gap: 8px; }
+  .logo { font-size: clamp(11px, 3.7vw, 17px); }
+  .nav-cta { padding: 0 10px; }
+}
 
 /* ===================================================================
    HERO
