@@ -88,8 +88,8 @@ window.CASA = {
     lista: [
       {
         id: "frente", nombre: "Frente y jardín", ubicacion: "Al frente",
-        foto: "img/fachada.jpg", encuadre: "50% 55%",
-        alt: "Frente de la casa con jardín y reja",
+        foto: "img/frente.jpg", encuadre: "50% 55%",
+        alt: "Frente de la casa con jardín, galería y entrada al garage",
         texto: "Jardín al frente con reja sobre Calle Calandria. Desde el jardín se entra al living; el garage tiene su propia entrada.",
         datos: [["Ubicación", "Sobre la calle"], ["Cierre", "Reja"], ["Fondo", "3 m"]]
       },
@@ -101,18 +101,18 @@ window.CASA = {
         datos: [["Ubicación", "Al frente"], ["Da a", "El jardín"], ["Medidas", "3,10 × 4,15 m"]]
       },
       {
-        id: "dormitorio", nombre: "Dormitorio principal", ubicacion: "[¿AL FRENTE O EN EL MEDIO?]",
-        foto: "img/dormitorio-1.jpg", encuadre: "50% 62%",
-        alt: "Dormitorio con cama de dos plazas y estantes",
-        texto: "Dormitorio con lugar para cama de dos plazas y estantes. Los dos dormitorios salen al pequeño corredor que lleva a la cocina y al baño.",
-        datos: [["Dormitorios", "2"], ["Placard", "Sí"], ["Medidas", "2,70 × 3 m"]]
+        id: "dormitorio-1", nombre: "Primer dormitorio", ubicacion: "Al frente",
+        foto: "img/dormitorio-2b.jpg", encuadre: "50% 60%",
+        alt: "Primer dormitorio con cucheta, cama y cajonera",
+        texto: "Dormitorio al frente, con lugar para cucheta, otra cama y cajonera. Los dos dormitorios salen al pequeño corredor que lleva a la cocina y al baño.",
+        datos: [["Ubicación", "Al frente"], ["Placard", "Sí"], ["Medidas", "2,70 × 3 m"]]
       },
       {
-        id: "dormitorio-2", nombre: "Segundo dormitorio", ubicacion: "[¿AL FRENTE O EN EL MEDIO?]",
-        foto: "img/dormitorio-2.jpg", encuadre: "50% 60%",
-        alt: "Segundo dormitorio con cucheta, cama y cajonera",
-        texto: "Segundo dormitorio, con lugar para cucheta, otra cama y cajonera.",
-        datos: [["Dormitorios", "2"], ["Placard", "Sí"], ["Medidas", "2,70 × 3 m"]]
+        id: "dormitorio-2", nombre: "Segundo dormitorio", ubicacion: "En el medio",
+        foto: "img/dormitorio-1.jpg", encuadre: "50% 62%",
+        alt: "Segundo dormitorio con cama de dos plazas y estantes",
+        texto: "Dormitorio detrás del primero, con lugar para cama de dos plazas y estantes.",
+        datos: [["Ubicación", "En el medio"], ["Placard", "Sí"], ["Medidas", "2,70 × 3 m"]]
       },
       {
         id: "cocina", nombre: "Cocina", ubicacion: "En el medio",
@@ -123,15 +123,15 @@ window.CASA = {
       },
       {
         id: "comedor", nombre: "Comedor", ubicacion: "Al fondo",
-        foto: "", encuadre: "50% 55%",               // FALTA FOTO del comedor
+        foto: "", encuadre: "50% 55%",               // sin foto: no aparece en el selector
         alt: "Comedor",
         texto: "Comedor al fondo de la casa, con salida al patio trasero cubierto.",
         datos: [["Ubicación", "Al fondo"], ["Sale a", "Patio cubierto"], ["Techo", "Losa"]]
       },
       {
         id: "parrilla", nombre: "Patio y parrilla", ubicacion: "Al fondo",
-        foto: "img/parrilla.jpg", encuadre: "50% 55%",
-        alt: "Parrilla de ladrillo con lugar para la leña",
+        foto: "img/parrilla-2.jpg", encuadre: "50% 55%",
+        alt: "Patio con parrilla de ladrillo y árboles",
         texto: "Parrilla de ladrillo en el patio del fondo, con pasto y árboles alrededor.",
         datos: [["Parrilla", "De ladrillo"], ["Piso", "Pasto"], ["Sombra", "Árboles"]]
       },
@@ -165,15 +165,15 @@ window.CASA = {
     puntos: [
       { nombre: "Frente y jardín", x: 37.0, y: 69.0, ambiente: "frente" },
       { nombre: "Living", x: 63.1, y: 44.3, ambiente: "living" },
-      { nombre: "Dormitorio al frente", x: 37.0, y: 44.3, ambiente: "" },
+      { nombre: "Primer dormitorio", x: 37.0, y: 44.3, ambiente: "dormitorio-1" },
       { nombre: "Garage", x: 17.1, y: 15.4, ambiente: "garage" },
-      { nombre: "Dormitorio", x: 37.0, y: 26.3, ambiente: "dormitorio" },
+      { nombre: "Segundo dormitorio", x: 37.0, y: 26.3, ambiente: "dormitorio-2" },
       { nombre: "Baño", x: 60.4, y: 26.0, ambiente: "" },
       { nombre: "Cocina", x: 79.1, y: 26.3, ambiente: "cocina" },
       { nombre: "Comedor", x: 65.6, y: 15.4, ambiente: "" },
       { nombre: "Patio cubierto", x: 35.9, y: 14.0, ambiente: "" },
-      { nombre: "Parrilla", x: 19.6, y: 7.6, ambiente: "parrilla" },
-      { nombre: "Fondo del terreno", x: 76.6, y: 7.6, ambiente: "fondo" }
+      { nombre: "Parrilla", x: 76.6, y: 7.6, ambiente: "parrilla" },
+      { nombre: "Fondo del terreno", x: 19.6, y: 7.6, ambiente: "fondo" }
     ]
   },
 
@@ -188,9 +188,9 @@ window.CASA = {
       { src: "img/living.jpg", nombre: "Living", alt: "Living con ventana, biblioteca y escritorio", ancha: true },
       { src: "img/living-2.jpg", nombre: "Living", alt: "Living con mesa, biblioteca y mueble" },
       { src: "img/cocina.jpg", nombre: "Cocina", alt: "Cocina con mesada, bacha y campana" },
-      { src: "img/dormitorio-1.jpg", nombre: "Dormitorio principal", alt: "Dormitorio con cama de dos plazas" },
-      { src: "img/dormitorio-2.jpg", nombre: "Segundo dormitorio", alt: "Segundo dormitorio con cucheta", ancha: true },
-      { src: "img/dormitorio-2b.jpg", nombre: "Segundo dormitorio", alt: "Segundo dormitorio con cucheta y cajonera" },
+      { src: "img/dormitorio-2.jpg", nombre: "Primer dormitorio", alt: "Primer dormitorio con cucheta", ancha: true },
+      { src: "img/dormitorio-2b.jpg", nombre: "Primer dormitorio", alt: "Primer dormitorio con cucheta y cajonera" },
+      { src: "img/dormitorio-1.jpg", nombre: "Segundo dormitorio", alt: "Segundo dormitorio con cama de dos plazas" },
       { src: "img/parrilla.jpg", nombre: "Parrilla", alt: "Parrilla de ladrillo con lugar para la leña", ancha: true },
       { src: "img/parrilla-2.jpg", nombre: "Patio y parrilla", alt: "Patio con parrilla y árboles" },
       { src: "img/fondo.jpg", nombre: "Fondo", alt: "Fondo del terreno con pasto y palmeras", ancha: true },
