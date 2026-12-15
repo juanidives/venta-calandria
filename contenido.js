@@ -115,6 +115,13 @@ window.CASA = {
         datos: [["Ubicación", "En el medio"], ["Placard", "Sí"], ["Medidas", "2,70 × 3 m"]]
       },
       {
+        id: "bano", nombre: "Baño", ubicacion: "En el medio",
+        foto: "img/bano.jpg", encuadre: "50% 60%",
+        alt: "Baño con ducha, inodoro, bidet y lavatorio",
+        texto: "Baño completo con ducha, inodoro, bidet, lavatorio y botiquín con espejo. Sale al corredor que une los dormitorios con la cocina.",
+        datos: [["Ubicación", "En el medio"], ["Ducha", "Sí"], ["Piso", "Cerámico"]]
+      },
+      {
         id: "cocina", nombre: "Cocina", ubicacion: "En el medio",
         foto: "img/cocina.jpg", encuadre: "50% 58%",
         alt: "Cocina con mesada, bacha y campana",
@@ -168,7 +175,7 @@ window.CASA = {
       { nombre: "Primer dormitorio", x: 37.0, y: 44.3, ambiente: "dormitorio-1" },
       { nombre: "Garage", x: 17.1, y: 15.4, ambiente: "garage" },
       { nombre: "Segundo dormitorio", x: 37.0, y: 26.3, ambiente: "dormitorio-2" },
-      { nombre: "Baño", x: 60.4, y: 26.0, ambiente: "" },
+      { nombre: "Baño", x: 60.4, y: 26.0, ambiente: "bano" },
       { nombre: "Cocina", x: 79.1, y: 26.3, ambiente: "cocina" },
       { nombre: "Comedor", x: 65.6, y: 15.4, ambiente: "" },
       { nombre: "Patio cubierto", x: 35.9, y: 14.0, ambiente: "" },
@@ -188,6 +195,7 @@ window.CASA = {
       { src: "img/living.jpg", nombre: "Living", alt: "Living con ventana, biblioteca y escritorio", ancha: true },
       { src: "img/living-2.jpg", nombre: "Living", alt: "Living con mesa, biblioteca y mueble" },
       { src: "img/cocina.jpg", nombre: "Cocina", alt: "Cocina con mesada, bacha y campana" },
+      { src: "img/bano.jpg", nombre: "Baño", alt: "Baño con ducha, inodoro, bidet y lavatorio" },
       { src: "img/dormitorio-2.jpg", nombre: "Primer dormitorio", alt: "Primer dormitorio con cucheta", ancha: true },
       { src: "img/dormitorio-2b.jpg", nombre: "Primer dormitorio", alt: "Primer dormitorio con cucheta y cajonera" },
       { src: "img/dormitorio-1.jpg", nombre: "Segundo dormitorio", alt: "Segundo dormitorio con cama de dos plazas" },
